@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homecoming 2025 Yearbook</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom configuration for Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#1e3a8a', // Deep Blue
+                        'secondary-gold': '#fcd34d', // Bright Gold
+                        'tertiary-pink': '#ec4899', // Spirit Pink (from shirts)
+                    },
+                    fontFamily: {
+                        // Using Inter as the default clean font
+                        sans: ['Inter', 'sans-serif'],
+                        // A more celebratory font for titles
+                        display: ['Bungee', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Add a celebratory custom font -->
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@100..900&display=swap" rel="stylesheet">
+
+
+    <style>
+        /* Ensures the background covers the entire viewport */
+        body {
+            background-color: #f3f4f6;
+            min-height: 100vh;
+        }
+        /* Custom styles for the yearbook page structure */
+        .yearbook-page {
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+        /* Styling for the text boxes to look like yearbook captions */
+        .caption-box {
+            padding: 0.5rem;
+            background-color: #fff;
+            border-bottom: 2px solid #1e3a8a;
+        }
+        .image-container img {
+            transition: transform 0.3s ease-in-out;
+        }
+        .image-container img:hover {
+            transform: scale(1.02);
+        }
+
+
+        /* Responsive grid layout for image collage */
+        .image-grid {
+            display: grid;
+            gap: 1rem;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: auto;
+        }
+        /* Desktop/Tablet layout */
+        @media (min-width: 768px) {
+            .image-grid {
+                grid-template-columns: repeat(3, 1fr);
+                /* Custom grid for varied sizes */
+                grid-template-areas:
+                    "img1 img2 img3"
+                    "img4 img4 img5"
+                    "img6 img7 img5"
+                    "img8 img8 img8";
+            }
+            .img1 { grid-area: img1; } /* Group shot 1 */
+            .img2 { grid-area: img2; } /* Sign photo */
+            .img3 { grid-area: img3; } /* Group shot 2 */
+            .img4 { grid-area: img4; } /* Selfie */
+            .img5 { grid-area: img5; } /* Soccer 1 */
+            .img6 { grid-area: img6; } /* Soccer 2 */
+            .img7 { grid-area: img7; } /* Singing group */
+            .img8 { grid-area: img8; } /* Full group */
+        }
+        @media (min-width: 1024px) {
+            .image-grid {
+                grid-template-columns: 2fr 1fr 1fr;
+                grid-template-rows: 200px 250px 200px 150px;
+                grid-template-areas:
+                    "img4 img1 img1"
+                    "img4 img2 img3"
+                    "img5 img6 img3"
+                    "img7 img8 img8";
+            }
+            .img4 { grid-area: img4; } /* Selfie */
+            .img1 { grid-area: img1; } /* Group shot 1 */
+            .img2 { grid-area: img2; } /* Sign photo */
+            .img3 { grid-area: img3; } /* Group shot 2 (now tall) */
+            .img5 { grid-area: img5; } /* Soccer 1 */
+            .img6 { grid-area: img6; } /* Soccer 2 */
+            .img7 { grid-area: img7; } /* Singing group */
+            .img8 { grid-area: img8; } /* Full group */
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+
+    <div class="yearbook-page max-w-6xl mx-auto bg-white p-6 md:p-10 rounded-xl">
+
+
+        <!-- HEADER SECTION: HOMECOMING TITLE -->
+        <header class="text-center mb-8 border-b-8 border-double border-secondary-gold pb-4">
+            <h1 class="font-display text-4xl sm:text-6xl md:text-7xl font-extrabold text-primary-blue tracking-wider leading-none">
+                H O M E C O M I N G
+            </h1>
+            <h2 class="font-sans text-xl md:text-3xl font-bold text-tertiary-pink mt-1">
+                Olney Distance Run, Talent Show, and Alumni Soccer Game!
+            </h2>
+        </header>
+
+
+        <!-- IMAGE COLLAGE GRID -->
+        <div class="image-grid">
+
+
+            <!-- Image 1: Group wearing black tops (IMG_6313.JPG) -->
+            <div class="image-container overflow-hidden rounded-lg img1">
+                <img class="w-full h-full object-cover"
+                     src="IMG_2867%20(1).jpg"
+                     alt="Group performing or gathering backstage"
+                     onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e3a8a/ffffff?text=Image+1+Error';" />
+                <div class="caption-box mt-1">
+                    <p class="text-xs md:text-sm text-primary-blue font-semibold">The Vibe Check: Backstage ready to bring down the house!</p>
+                </div>
+            </div>
+
+
+            <!-- Image 2: Selling at the Sophomore booth (IMG_6234.HEIC) -->
+            <div class="image-container overflow-hidden rounded-lg img2">
+                <img class="w-full h-full object-cover"
+                     src="IMG_6288.jpg"
+                     alt="Students at the Sophomore class booth"
+                     onerror="this.onerror=null;this.src='https://placehold.co/600x400/fcd34d/1e3a8a?text=Image+2+Error';" />
+                <div class="caption-box mt-1">
+                    <p class="text-xs md:text-sm text-primary-blue font-semibold">Sophomore Power! Pumpkin bread was the real winner this year.</p>
+                </div>
+            </div>
+
+
+            <!-- Image 3: Group selling outside Music Box (IMG_6232.HEIC) -->
+            <div class="image-container overflow-hidden rounded-lg img3">
+                <img class="w-full h-full object-cover"
+                     src="IMG_6213.jpg"
+                     alt="Students selling food outside the Music Box building"
+                     onerror="this.onerror=null;this.src='https://placehold.co/600x400/ec4899/ffffff?text=Image+3+Error';" />
+                <div class="caption-box mt-1">
+                    <p class="text-xs md:text-sm text-primary-blue font-semibold">Sun, snacks, and spirit! Nothing beats serving up smiles.</p>
+                </div>
+            </div>
+
+
+            <!-- Image 4: Close-up Selfie (IMG_6244.HEIC) -->
+            <div class="image-container overflow-hidden rounded-lg img4">
+                <img class="w-full h-full object-cover"
+                     src="IMG_6313.JPG"
+                     alt="Close-up selfie of three happy students"
+                     onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e3a8a/ffffff?text=Image+4+Error';" />
+                <div class="caption-box mt-1">
+                    <p class="text-xs md:text-sm text-primary-blue font-semibold">Besties and Blue! That post-game glow is real.</p>
+                </div>
+            </div>
+
+
+            <!-- Image 5: Soccer Team Group 1 (IMG_6254.HEIC) -->
+            <div class="image-container overflow-hidden rounded-lg img5">
+                <img class="w-full h-full object-cover"
+                     src="IMG_0353%202.jpg"
+                     alt="Soccer team group photo on the field"
+                     onerror="this.onerror=null;this.src='https://placehold.co/600x400/fcd34d/1e3a8a?text=Image+5+Error';" />
+                <div class="caption-box mt-1">
+                    <p class="text-xs md:text-sm text-primary-blue font-semibold">Victory in the Air! The whole squad showed up for Homecoming sports.</p>
+                </div>
+            </div>
+
+
+            <!-- Image 6: Soccer Team Group 2 (IMG_6255.HEIC) -->
+            <div class="image-container overflow-hidden rounded-lg img6">
+                <img class="w-full h-full object-cover"
+                     src="IMG_6232.jpg"
+                     alt="Soccer team group photo with different poses"
+                     onerror="this.onerror=null;this.src='https://placehold.co/600x400/ec4899/ffffff?text=Image+6+Error';" />
+                <div class="caption-box mt-1">
+                    <p class="text-xs md:text-sm text-primary-blue font-semibold">Teamwork makes the dream work (and the best photo ops!).</p>
+                </div>
+            </div>
+
+
+            <!-- Image 7: Singing Group (IMG_0353 2.HEIC) -->
+            <div class="image-container overflow-hidden rounded-lg img7">
+                <img class="w-full h-full object-cover"
+                     src="IMG_6234.jpg"
+                     alt="Choir or singing group performing on stage with colored lights"
+                     onerror="this.onerror=null;this.src='https://placehold.co/600x400/1e3a8a/ffffff?text=Image+7+Error';" />
+                <div class="caption-box mt-1">
+                    <p class="text-xs md:text-sm text-primary-blue font-semibold">Lights, Mic, Action! The talent show was unforgettable.</p>
+                </div>
+            </div>
+
+
+            <!-- Image 8: Soccer players sitting on the grass (IMG_6261.HEIC) -->
+            <div class="image-container overflow-hidden rounded-lg img8">
+                <img class="w-full h-full object-cover"
+                     src="IMG_9574.jpg"
+                     alt="Soccer players resting on the grass"
+                     onerror="this.onerror=null;this.src='https://placehold.co/600x400/fcd34d/1e3a8a?text=Image+8+Error';" />
+                <div class="caption-box mt-1">
+                    <p class="text-xs md:text-sm text-primary-blue font-semibold">The post-game hang. Couldn't have asked for a better day!</p>
+                </div>
+            </div>
+
+
+        </div>
+
+
+        <!-- FOOTER / MESSAGE SECTION -->
+        <footer class="mt-8 pt-4 border-t-4 border-primary-blue">
+            <h3 class="font-display text-2xl text-secondary-gold text-center mb-4">
+                THE MEMORIES ARE FOREVER.
+            </h3>
+            <div class="bg-gray-50 p-4 rounded-lg shadow-inner">
+                <p class="text-lg italic text-gray-700 text-center">
+                    "From the spirited booths and the energy of the field to the amazing performances in the evening, this year's Homecoming was truly a celebration of community. We laughed, we cheered, and we made memories that will last a lifetime. Thank you to everyone who made it the best one yet!"
+                </p>
+                <p class="text-sm font-bold text-right mt-3 text-primary-blue">- The Yearbook Committee </p>
+            </div>
+        </footer>
+
+
+    </div>
+
+
+</body>
+</html>
+
